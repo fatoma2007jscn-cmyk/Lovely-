@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قلعة السيد مختار</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:#090603;
+color:#e1bc73;
+overflow-x:hidden;
+}
+
+.page{
+display:none;
+min-height:100vh;
+padding:20px;
+}
+
+.active{
+display:block;
+}
+
+.gold{
+border:2px solid #a8732c;
+border-radius:20px;
+background:#100a06;
+box-shadow:0 0 25px rgba(215,155,59,.25);
+padding:20px;
+margin-bottom:20px;
+}
+
+.title{
+font-size:38px;
+text-align:center;
+color:#d7a04d;
+margin-bottom:20px;
+}
+
+.center{
+text-align:center;
+}
+
+.hero{
+height:100vh;
+background:url('gate.jpg') center center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.heroBox{
+width:95%;
+max-width:450px;
+background:rgba(0,0,0,.85);
+padding:25px;
+border-radius:20px;
+border:2px solid #b57b2d;
+text-align:center;
+}
+
+input{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+margin-top:15px;
+font-size:18px;
+background:#1c120b;
+color:white;
+}
+
+button{
+margin-top:15px;
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+background:linear-gradient(#d4a252,#8d5e23);
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+button:hover{
+opacity:.9;
+}
+
+.welcome{
+display:flex;
+gap:15px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.welcome img{
+width:170px;
+border-radius:15px;
+border:3px solid #c28d3c;
+}
+
+.scroll{
+background:#d8c29d;
+color:#412b14;
+padding:25px;
+border-radius:15px;
+line-height:2;
+font-size:22px;
+text-align:center;
+}
+
+.message{
+font-size:24px;
+line-height:2.2;
+text-align:center;
+padding:15px;
+}
+
+.loot{
+background:#24160d;
+padding:20px;
+border-radius:15px;
+font-size:24px;
+line-height:2.1;
+text-align:center;
+}
+
+.final{
+font-size:34px;
+text-align:center;
+line-height:2;
+padding:30px;
+}
+
+.small{
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- البوابة -->
+
+<div id="gatePage" class="hero active">
+
+<div class="heroBox">
+
+<h1 style="color:#d7a04d">
+بوابة قلعة السيد مختار
+</h1>
+
+<br>
+
+<p style="line-height:2">
+أيها المحارب الشجاع...
+<br>
+ما هو تاريخ اليوم الذي ارتبط فيه مختار بالسيدة فاطمة؟ ❤️
+</p>
+
+<input
+id="password"
+placeholder="أدخل الرمز السري">
+
+<button onclick="openGate()">
+افتح البوابة
+</button>
+
+</div>
+
+</div>
+
+<!-- الترحيب -->
+
+<div id="page1" class="page">
+
+<div class="gold">
+
+<div class="welcome">
+
+<img src="mokhtar.jpg">
+
+<div>
+
+<h1 class="title">
+أهلاً وسهلاً بالسيد مختار
+</h1>
+
+<p class="small">
+لقد دخلت قلعة السيادة الخاصة بك
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="gold">
+
+<div class="scroll">
+
+📜 <b>فرمان سلطاني</b>
+
+<br><br>
+
+بأمرٍ من السيدة فاطمة...
+
+يُعلن العفو العام والمصالحة والمحبة والوفاء.
+
+وتبقى هذه الذكرى خالدة في قلب السيد مختار.
+
+❤️
+
+</div>
+
+</div>
+
+<button onclick="nextPage('page1','page2')">
+التالي
+</button>
+
+</div>
+
+<!-- الرسالة -->
+
+<div id="page2" class="page">
+
+<div class="gold">
+
+<h1 class="title">
+🛡️ رسالة إلى سيد قلبي
+</h1>
+
+<div class="message">
+
+إلى سيّد قلبي ومختاري..
+
+أردت أن أذكرك في هذا المكتوب أنك لست مجرد شخص عابر في حياتي،
+
+أنت المحارب الذي أستند عليه في كل معارك الحياة، وأماني بعد الله.
+
+زعلنا عابر،
+
+لكن مكانتك في قلبي ثابتة راسخة لا تهزها الرياح.
+
+لا تبتئس يا سيّد قلبي،
+
+فنحن معاً أقوى من أي زعل،
+
+صح ولا مش صح؟
+
+أكيد صححح. 🛡️👑❤️
+
+</div>
+
+</div>
+
+<button onclick="nextPage('page2','page3')">
+التالي
+</button>
+
+</div>
+
+<!-- الغنائم -->
+
+<div id="page3" class="page">
+
+<div class="gold">
+
+<h1 class="title">
+🎁 صندوق الغنائم
+</h1>
+
+<div class="loot">
+
+أصدق وأجمل غنيمة فزت بها في سنيني هي أنت.
+
+حبك هو وطني الذي لا أغادره،
+
+ومهما اختلفنا أو عصّبنا،
+
+سنعود دائماً إلى خيمتنا الدافئة،
+
+لأننا روح واحدة في جسدين.
+
+أحبك اليوم،
+
+وغداً،
+
+وإلى نهاية العمر يا توتي. 💍❤️
+
+</div>
+
+</div>
+
+<button onclick="nextPage('page3','page4')">
+التالي
+</button>
+
+</div>
+
+<!-- معاهدة الصلح -->
+
+<div id="page4" class="page">
+
+<div class="gold">
+
+<h1 class="title">
+🤝 معاهدة الصلح
+</h1>
+
+<div class="message">
+
+نحن مختار وفاطمة،
+
+نتعاهد على المحبة والاحترام والدعم المتبادل.
+
+وعلى أن يبقى الحب أقوى من أي زعل.
+
+❤️
+
+</div>
+
+</div>
+
+<button onclick="finishPeace()">
+نعم تم الصلح
+</button>
+
+</div>
+
+<!-- النهاية -->
+
+<div id="page5" class="page">
+
+<div class="gold">
+
+<div class="final">
+
+🏰❤️
+
+تم الصلح بنجاح
+
+<br><br>
+
+قم بالخروج الآن
+
+<br><br>
+
+وقل:
+
+<br><br>
+
+❤️ أحبك يا فطومة ❤️
+
+<br><br>
+
+لأنها تحبك
+
+🥹❤️
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openGate(){
+
+let pass =
+document.getElementById("password")
+.value
+.trim();
+
+if(pass==="24/9/2022"){
+
+document.getElementById("gatePage")
+.classList.remove("active");
+
+document.getElementById("page1")
+.classList.add("active");
+
+}else{
+
+alert("الرمز السري غير صحيح");
+
+}
+
+}
+
+function nextPage(current,next){
+
+document.getElementById(current)
+.classList.remove("active");
+
+document.getElementById(next)
+.classList.add("active");
+
+window.scrollTo(0,0);
+
+}
+
+function finishPeace(){
+
+document.getElementById("page4")
+.classList.remove("active");
+
+document.getElementById("page5")
+.classList.add("active");
+
+window.scrollTo(0,0);
+
+}
+
+</script>
+
+</body>
+  </html>
